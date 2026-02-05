@@ -1,0 +1,25 @@
+[workspace]
+authors = ["Fabrizio Torrico <fabriziotorrico27@gmail.com>"]
+channels = ["conda-forge"]
+name = "efficient-movment-recognition"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[system-requirements]
+cuda = "12.0"
+
+[tasks]
+
+[dependencies]
+pytorch-gpu = "*"
+python = ">=3.11,<3.13"
+py-opencv = ">=4.13.0,<5"
+tqdm = ">=4.67.1,<5"
+ultralytics = ">=8.4.7,<9"
+pytorch = ">=2.9.1,<3"
+torchvision = "==0.24.0"
+torchaudio = ">=2.9.1,<3"
+scikit-learn = ">=1.8.0,<2"
+
+[pypi-dependencies]
+opencv-python-headless = "*"

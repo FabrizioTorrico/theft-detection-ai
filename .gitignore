@@ -1,0 +1,65 @@
+# Pixi environments
+.pixi
+!.pixi/config.toml # Keep config if it exists inside .pixi (unlikely but safe)
+pixi.lock # Usually we keep the lock file, but if it generates environment stuff, .pixi is the folder.
+
+# General Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.env
+.venv
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# ----------------------------
+# [ETAPA 1] Vision Engine
+# ----------------------------
+# Dataset: Images and Labels (Raw Data)
+01_vision_engine/datasets/*
+
+# Ignore YOLO training runs
+**/runs/
+*.pt
+*.csv
+
+# Ignore specific image formats in the engine folders
+01_vision_engine/**/*.png
+01_vision_engine/**/*.jpg
+
+# Keep data.yaml as it is configuration
+!01_vision_engine/datasets/data.yaml
+
+# Weights (Heavy files)
+01_vision_engine/weights/*.pt
+01_vision_engine/weights/*.onnx
+
+# ----------------------------
+# [ETAPA 2] Temporal Engine
+# ----------------------------
+# Processed Sequences (Tensors .npy)
+02_temporal_engine/data_sequences/*
+*.npy
+
+# Trained Models (.pth)
+02_temporal_engine/models/*.pth
+02_temporal_engine/models/*.pt
+
+# ----------------------------
+# System & Misc
+# ----------------------------
+# Output videos or streams if any
+*.mp4
+*.avi

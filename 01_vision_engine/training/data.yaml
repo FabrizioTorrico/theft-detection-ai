@@ -1,0 +1,16 @@
+# 01_vision_engine/training/data.yaml
+
+# (Elimina la linea 'path: ...', la pondremos por código)
+train: images/train
+val: images/val
+test: images/test
+
+# Keypoints
+kpt_shape: [17, 3]
+flip_idx: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+
+# Clases
+nc: 2
+names:
+  0: persona
+  1: item
